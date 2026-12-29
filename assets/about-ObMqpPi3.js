@@ -1,0 +1,1 @@
+import{t}from"./film-yHUFzm8u.js";var e=document.querySelector(`#film[data-video]`);e?.dataset.video&&(e.hidden=!1,e.addEventListener(`click`,()=>{let n=document.createElement(`div`);n.className=`film`,n.append(t(e.dataset.video)),e.replaceWith(n)}));
