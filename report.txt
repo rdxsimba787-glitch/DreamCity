@@ -1,0 +1,37 @@
+SiteSaver Offline Archive Report
+================================
+Target URL        : https://kalurghat.vercel.app/
+Domain            : kalurghat.vercel.app
+Started           : 2026-12-29T15:57:43.047Z
+Elapsed Time      : 13.0s
+Pages Crawled     : 3
+Unique Assets     : 60
+Retries Executed  : 0
+Recovery Passes   : 0
+Fixpoint Cycles   : 4
+Wayback Fallbacks : 0
+Failed Items      : 0
+Missing Offline   : 0
+Total Data        : 8.83 MB
+
+File Type Breakdown:
+  HTML Pages      : 5
+  Images          : 26
+  Audio           : 3
+  Video           : 1
+  Fonts           : 9
+  CSS             : 2
+  JavaScript      : 5
+  Data & Other    : 12
+
+Archive Structure:
+  /index.html                Main entry point (with offline-shim.js)
+  /offline-shim.js           Runtime fetch/XHR/Audio/Image URL mapper
+  /offline-map.json          URL -> local path lookup index
+  /_external/<host>/...      Third-party hosted assets
+  /_data/                    Captured IndexedDB, storage & WebSocket logs
+  /_sources/                 Extracted source-map original sources
+  /report.txt                Summary report
+  /failed-files.txt          List of failed URLs + reasons + attempts
+  /missing-from-offline.txt  Offline verification missing-request report
+  /debug.log                 Detailed diagnostic log

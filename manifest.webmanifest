@@ -1,0 +1,32 @@
+{
+  "name": "কালুরঘাট",
+  "short_name": "কালুরঘাট",
+  "description": "কর্ণফুলী নদী আর কালুরঘাট ব্রিজ নিয়ে বানানো 3D ওপেন ওয়ার্ল্ড গেম। হাঁটুন, সাঁতার কাটুন, সাম্পান আর স্পিডবোট চালান, পুলিশের হাত থেকে পালান। ফোন আর কম্পিউটারের ব্রাউজারে ফ্রি, ডাউনলোড লাগে না।",
+  "lang": "bn",
+  "start_url": "index-83f73228.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#24100c",
+  "theme_color": "#7a1f16",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
